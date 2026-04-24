@@ -24,7 +24,8 @@ resource "aws_s3_bucket" "website" {
   force_destroy = var.force_destroy
 
   tags = merge(var.tags, {
-    Name = var.bucket_name
+    Name      = var.bucket_name
+    ManagedBy = "Realm9"
   })
 }
 
