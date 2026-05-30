@@ -12,7 +12,7 @@ variable "aws_region" {
 variable "index_document" {
   type        = string
   description = "Index document for the website"
-  default     = "index.html"
+  default     = "home.html"
 }
 
 variable "error_document" {
@@ -24,7 +24,7 @@ variable "error_document" {
 variable "enable_cloudfront" {
   type        = bool
   description = "Enable CloudFront CDN in front of the S3 bucket"
-  default     = false
+  default     = true
 }
 
 variable "cloudfront_price_class" {
@@ -42,5 +42,5 @@ variable "force_destroy" {
 variable "tags" {
   type        = map(string)
   description = "Tags to apply to all resources"
-  default     = {}
+  default     = {} 
 }
