@@ -50,3 +50,9 @@ variable "enable_versioning" {
   description = "Enable versioning for the S3 bucket"
   default     = false
 }
+
+variable "test_variable" {
+  type        = string
+  description = "A test variable to validate the feature"
+  default     = "test_value"
+}
